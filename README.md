@@ -4,7 +4,7 @@
 
 **Turning Ideas into Functional Modern Websites**
 
-I build clean, responsive web applications with JavaScript, from the screen you click to the database behind it.
+I create fast, mobile-friendly web apps with clean design and reliable code.
 
 ---
 
